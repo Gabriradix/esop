@@ -1,0 +1,20 @@
+ESOP - Easy Splat Operators
+Copyright 2026 Gabriele Radicello
+
+ESOP is licensed under the GNU General Public License v3.0 (see LICENSE), because it includes
+and builds source code of Spirula Studio.
+
+Third-party components:
+
+- Spirula Studio (https://github.com/harry7557558/spirula-studio), GPL-3.0.
+  Source vendored at third_party/spirula-src (tag v2026.11.27); ESOP builds its
+  structure-from-motion tool from it (bridge/tools/build_spirula_sfm.py) into bin/<platform>/.
+
+- PERF-GS (https://github.com/electronicarts/perf-gs), Copyright (c) 2026 Electronic Arts Inc.,
+  BSD-3-Clause. Pinned at commit 6c3a9b6, run as a separate process.
+
+- TDFam (https://github.com/dotsimulate/tdfam), Copyright 2025-2026 Lyell Hintz, Dan Molnar
+  and TDFam contributors, Apache-2.0. Bundled inside td/ESOP_family.tox; its NOTICE and
+  LICENSE are kept in td/TDFAM_NOTICE.txt and td/TDFAM_LICENSE.txt.
+
+- Tanks and Temples "train" (datasets/, not distributed with ESOP): research-only licence.
