@@ -3,7 +3,9 @@
 A TouchDesigner (2025+) operator family for 3D Gaussian Splatting: photos -> camera poses ->
 live training -> load / render, with a workflow panel. Later: edit, relight, 4DGS.
 
-![ESOP workflow panel training a splat live](td/screens/esop_live_training.gif)
+[![ESOP workflow panel training a splat live](td/screens/esop_live_training.gif)](td/screens/esop_live_training.mp4)
+
+**[Watch the full video (48 s, 1080p)](td/screens/esop_live_training.mp4)**
 
 *ESOP workflow panel: from 67 photos to a trained splat in about 3 min 20 s on a GTX 1650 (4 GB).
 Sped up where noted. Photos: [Buddha dataset](https://github.com/alicevision/dataset_buddha), AliceVision,
